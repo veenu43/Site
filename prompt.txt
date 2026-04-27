@@ -1,0 +1,8 @@
+Please build me a Professional Website running locally.My linkedin profile is in Profile.pdf. Make the website stunning: enterprise  meets edgy. it should include about me ,my carrier journey to a portfolio(for future).Iterate to make it as slick and professional as possible and let me know only when complete.Use NextJS.
+
+Thats great. Please now add the ability to have an AI chat with a "Digital Twin" which can asnwer questions about my career. Please use OpenRouter.
+My OPENROUTER_API_KEY isn in the .env file in the project.Please use the model named "openai/gpt-oss-120b:free". Make the changes,make sure it works,let me know when ready for me
+
+Please now write me a comprehensive tutorial in markdown called tutorial.md that is suitable for a complete beginner in frontend coding,to walk me through what you have done here. Include a summary of the techhnology, a high level walk through, and a detailed code review with code samples. End with 5 suggestion for ways that the code could be improved based on a self-review
+
+Please do a comprehensive code review of this project  and write the results to review.md inlcuding any remedial actions needed. Don't actually change any code
